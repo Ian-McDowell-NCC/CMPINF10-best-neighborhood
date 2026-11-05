@@ -1,0 +1,6 @@
+name: cmpinf-final
+dependencies:
+  - numpy
+  - matplotlib
+  - pandas
+  - geopandas  - ckanapi
