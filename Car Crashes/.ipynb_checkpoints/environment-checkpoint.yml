@@ -1,9 +1,0 @@
-name: cmpinf-final
-channels:
-  - conda-forge
-  - defaults
-dependencies:
-  - numpy
-  - matplotlib
-  - pandas
-  - geopandas  - ckanapi
